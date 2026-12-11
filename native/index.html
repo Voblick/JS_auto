@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вход в аккаунт</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#login-form">Перейти к форме входа</a>
+
+    <header class="page-header">
+      <a class="logo" href="#">JS Auth</a>
+      <nav class="page-nav" aria-label="Основная навигация">
+        <a href="https://github.com/Voblick/JS_project" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="auth-card" aria-labelledby="auth-title">
+        <h1 class="auth-card__title" id="auth-title">Вход в аккаунт</h1>
+        <p class="auth-card__text">Войдите через соцсети или используйте почту и пароль.</p>
+
+        <div class="social-list">
+          <button class="social-button" type="button" data-provider="Google">Войти через Google</button>
+          <button class="social-button" type="button" data-provider="GitHub">Войти через GitHub</button>
+          <button class="social-button" type="button" data-provider="VK">Войти через VK</button>
+        </div>
+
+        <p class="divider"><span>или</span></p>
+
+        <form class="login-form" id="login-form" novalidate>
+          <fieldset class="login-form__group">
+            <legend class="login-form__legend">Данные для входа</legend>
+
+            <div class="field">
+              <label class="field__label" for="login">Почта</label>
+              <input
+                class="field__input"
+                id="login"
+                name="login"
+                type="email"
+                autocomplete="username"
+                placeholder="name@mail.ru"
+                aria-describedby="login-error"
+                aria-required="true"
+              />
+              <p class="field__error" id="login-error"></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="password">Пароль</label>
+              <input
+                class="field__input"
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                placeholder="Минимум 8 символов"
+                aria-describedby="password-error"
+                aria-required="true"
+              />
+              <p class="field__error" id="password-error"></p>
+            </div>
+          </fieldset>
+
+          <label class="checkbox">
+            <input class="checkbox__input" id="save-session" name="save-session" type="checkbox" />
+            <span class="checkbox__text">Сохранять сессию</span>
+          </label>
+
+          <button class="submit-button" type="submit">Войти</button>
+          <p class="message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>Учебный проект по JavaScript, 2026</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
